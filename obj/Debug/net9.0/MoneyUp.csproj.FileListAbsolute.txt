@@ -1,0 +1,158 @@
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.csproj.AssemblyReference.cache
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.AssemblyInfoInputs.cache
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.AssemblyInfo.cs
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.csproj.CoreCompileInputs.cache
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.RazorAssemblyInfo.cache
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.RazorAssemblyInfo.cs
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\appsettings.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.staticwebassets.runtime.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.staticwebassets.endpoints.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.exe
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.deps.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.runtimeconfig.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.pdb
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Dapper.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\scopedcss\bundle\MoneyUp.styles.css
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\3ih1cw6amj-61n19gt1b8.gz
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\7nmjybo7o9-t833ou9cki.gz
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\mru7ivngqo-24k6bmtqn5.gz
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\w8mo83ibty-mzyo5d8fq3.gz
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\kku63nh4si-n6q4ic4zfs.gz
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\nm9g2qzw96-v877nq9xdb.gz
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\n58elu0b3d-2di9qqxm5h.gz
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\tc8l5dglof-etoxv7z6ve.gz
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.csproj.Up2Date
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\refint\MoneyUp.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.pdb
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.genruntimeconfig.cache
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\ref\MoneyUp.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\appsettings.Development.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\appsettings.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.staticwebassets.runtime.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.staticwebassets.endpoints.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.exe
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.deps.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.runtimeconfig.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\MoneyUp.pdb
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Azure.Core.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Azure.Identity.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Dapper.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.ClientModel.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.Memory.Data.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.Runtime.Caching.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\de\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\es\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\fr\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\it\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\ja\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\ko\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\ru\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.csproj.AssemblyReference.cache
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\rpswa.dswa.cache.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.GeneratedMSBuildEditorConfig.editorconfig
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.AssemblyInfoInputs.cache
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.AssemblyInfo.cs
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.csproj.CoreCompileInputs.cache
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.MvcApplicationPartsAssemblyInfo.cache
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.RazorAssemblyInfo.cache
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.RazorAssemblyInfo.cs
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\scopedcss\bundle\MoneyUp.styles.css
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\3ih1cw6amj-61n19gt1b8.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\7nmjybo7o9-t833ou9cki.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\mru7ivngqo-24k6bmtqn5.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\w8mo83ibty-mzyo5d8fq3.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\kku63nh4si-n6q4ic4zfs.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\nm9g2qzw96-v877nq9xdb.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\n58elu0b3d-2di9qqxm5h.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\tc8l5dglof-etoxv7z6ve.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\staticwebassets.build.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\staticwebassets.build.json.cache
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\staticwebassets.development.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.csproj.Up2Date
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\refint\MoneyUp.dll
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.pdb
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\MoneyUp.genruntimeconfig.cache
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\ref\MoneyUp.dll
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\olifbhwcl4-k3scqlmv5m.gz
+C:\Users\49700741\Downloads\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\q9tf35ij7z-w6x8kcauce.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\q9tf35ij7z-w6x8kcauce.gz
+Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\obj\Debug\net9.0\compressed\olifbhwcl4-k3scqlmv5m.gz

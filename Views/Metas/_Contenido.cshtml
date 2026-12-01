@@ -1,0 +1,160 @@
+<section class="metasPagina">
+    <div class="container metasContenedor">
+        <header class="metasEncabezado">
+            <div>
+                <h1>Metas</h1>
+                <p>Organizá tus objetivos y seguí cuánto te falta para alcanzarlos.</p>
+            </div>
+            <button type="button" class="metasBotonPrincipal" data-open-meta-modal aria-label="Abrir nueva meta">+ Nueva meta</button>
+        </header>
+        <div class="metasCuadriculaResumen">
+            <article class="metasTarjetaResumen">
+                <span class="metasEtiquetaResumen">Total ahorrado</span>
+                <strong>@ViewBag.Pagina.TotalAhorradoTexto</strong>
+            </article>
+            <article class="metasTarjetaResumen">
+                <span class="metasEtiquetaResumen">Metas activas</span>
+                <strong>@ViewBag.Pagina.MetasActivas</strong>
+            </article>
+            <article class="metasTarjetaResumen">
+                <span class="metasEtiquetaResumen">Progreso promedio</span>
+                <strong>@ViewBag.Pagina.ProgresoTexto%</strong>
+            </article>
+            <article class="metasTarjetaResumen">
+                <span class="metasEtiquetaResumen">Aporte este mes</span>
+                <strong>@ViewBag.Pagina.AporteEsteMesTexto</strong>
+            </article>
+        </div>
+        <div class="metasContenido">
+            <section class="metasPanel metasPrincipalPanel">
+                <div class="metasPanelEncabezado">
+                    <h2>Tus metas</h2>
+                    <div class="metasTabs" aria-label="Filtro de metas">
+                        <a class="metasTab @ViewBag.Pagina.ActivasClase" asp-controller="Metas" asp-action="Index" asp-route-estado="Activa">Activas</a>
+                        <a class="metasTab @ViewBag.Pagina.CumplidasClase" asp-controller="Metas" asp-action="Index" asp-route-estado="Cumplida">Cumplidas</a>
+                    </div>
+                </div>
+                @if (!ViewBag.Pagina.TieneMetas)
+                {
+                    <div class="metasVacioEstado">
+                        <p>
+                            @ViewBag.Pagina.VacioTexto
+                        </p>
+                    </div>
+                }
+                else
+                {
+                    <div class="metasLista">
+                        @foreach (var meta in ViewBag.Pagina.Metas)
+                        {
+                            <article class="metasTarjetaObjetivo">
+                                <div class="metasMetaEncabezado">
+                                    <div class="metasMetaNombreContenedor">
+                                        <span class="metasMetaIcono icon icon-@meta.IconoClase" aria-hidden="true"></span>
+                                        <div>
+                                            <h3>@meta.Nombre</h3>
+                                            <span class="metasMetaMonto">Objetivo: @meta.ObjetivoTexto</span>
+                                        </div>
+                                    </div>
+                                    <div class="metasMetaMetrica">
+                                        <span class="metasMetaValor">@meta.AhorroTexto</span>
+                                        <span class="metasMetaPorcentaje">@meta.PorcentajeTexto</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="metasBarraProgreso" aria-label="Progreso de la meta @meta.Nombre">
+                                        <span style="width:@meta.Ancho%"></span>
+                                    </div>
+                                </div>
+                                <div class="metasMetaPie">
+                                    <span>Ahorro neto</span>
+                                    <strong>@meta.AhorroTexto</strong>
+                                </div>
+                            </article>
+                        }
+                    </div>
+                }
+            </section>
+            <aside class="metasLateralColumn">
+                <section class="metasPanel metasLateralCaja">
+                    <div class="metasLateralEncabezado">
+                        <h2>Próximos aportes</h2>
+                    </div>
+                    @if (!ViewBag.Pagina.TieneAportes)
+                    {
+                        <p class="metasLateralVacio">No tenés próximos aportes programados.</p>
+                    }
+                    else
+                    {
+                        <ul class="metasAportesLista">
+                            @foreach (var aporte in ViewBag.Pagina.ProximosAportes)
+                            {
+                                <li>
+                                    <span class="metasAporteIcono icon icon-@aporte.IconoClase" aria-hidden="true"></span>
+                                    <div>
+                                        <strong>@aporte.NombreMeta</strong>
+                                        <span>@aporte.FechaTexto</span>
+                                    </div>
+                                    <strong class="metasAporteMonto">@aporte.MontoTexto</strong>
+                                </li>
+                            }
+                        </ul>
+                    }
+                </section>
+                <section class="metasPanel metasMensajeCaja">
+                    <div class="metasLateralEncabezado">
+                        <span class="metasMensajeIcono icon icon-idea" aria-hidden="true"></span>
+                        <h2>Mensaje de Up</h2>
+                    </div>
+                    <p>Próximamente, Up te ayudará a planificar tus aportes.</p>
+                </section>
+            </aside>
+        </div>
+    </div>
+</section>
+<dialog id="nueva-meta-modal" class="metasDialogoObjetivo" aria-labelledby="meta-modal-title" aria-describedby="meta-modal-description" data-open-modal="false" data-has-server-errors="false">
+    <div class="metasMetaDialogoPanel">
+        <button type="button" class="metasDialogoCerrar" aria-label="Cerrar nueva meta" data-close-meta-modal>
+            <span aria-hidden="true">×</span>
+        </button>
+        <form method="post" asp-controller="Metas" asp-action="Crear" class="metasFormularioObjetivo" novalidate>
+            <div class="metasDialogoEncabezado">
+                <div>
+                    <h2 id="meta-modal-title">Crear nueva meta</h2>
+                    <p id="meta-modal-description">Definí tu objetivo y empezá a ahorrar.</p>
+                </div>
+            </div>
+            <div data-form-errors class="metasFormularioResumen">
+            </div>
+            <div class="metasFormularioCuadricula">
+                <div class="metasCampo">
+                    <label for="NombreMeta">Nombre de la meta</label>
+                    <input id="NombreMeta" name="NombreMeta" type="text" value="" maxlength="100" aria-invalid="false" />
+                </div>
+                <div class="metasCampo">
+                    <label for="MontoObjetivo">Monto objetivo</label>
+                    <div class="movimientoMontoEntradaContenedor">
+                        <span aria-hidden="true">$</span>
+                        <input id="MontoObjetivo" name="MontoObjetivo" type="text" value="" inputmode="decimal" autocomplete="off" placeholder="1.500,50" aria-invalid="false" data-money />
+                    </div>
+                </div>
+                <div class="metasCampo">
+                    <label for="AhorroInicial">Ahorro inicial</label>
+                    <div class="movimientoMontoEntradaContenedor">
+                        <span aria-hidden="true">$</span>
+                        <input id="AhorroInicial" name="AhorroInicial" type="text" value="" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-invalid="false" data-money />
+                    </div>
+                    <small class="metasAyudaTexto">Se descontará de tu saldo disponible y quedará reservado en esta meta.</small>
+                </div>
+                <div class="metasCampo">
+                    <label for="FechaObjetivo">Fecha objetivo</label>
+                    <input id="FechaObjetivo" name="FechaObjetivo" type="date" value="" aria-invalid="false" />
+                </div>
+            </div>
+            <div class="metasModalAcciones">
+                <button type="button" class="metasSecundarioBoton" data-close-meta-modal>Cancelar</button>
+                <button type="submit" class="metasBotonPrincipal">+ Crear meta</button>
+            </div>
+        </form>
+    </div>
+</dialog>

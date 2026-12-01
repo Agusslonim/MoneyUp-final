@@ -1,0 +1,464 @@
+<section class="movimientosPagina">
+    <div class="container contenedorMovimientos">
+        <header class="encabezadoMovimientos">
+            <div>
+                <h1>Movimientos</h1>
+                <p>Registrá y organizá todos tus movimientos.</p>
+            </div>
+            <button type="button" class="metasBotonPrincipal" data-open-movement-modal aria-label="Abrir nuevo movimiento">
+                + Nuevo movimiento
+            </button>
+        </header>
+        <div class="cuadriculaResumen">
+            <article class="tarjetaResumen">
+                <span class="etiquetaResumen">Saldo actual</span>
+                <strong>@ViewBag.Pagina.SaldoActualTexto</strong>
+            </article>
+            <article class="tarjetaResumen income">
+                <span class="etiquetaResumen">Ingresos del mes</span>
+                <strong>@ViewBag.Pagina.IngresosMesTexto</strong>
+            </article>
+            <article class="tarjetaResumen expense">
+                <span class="etiquetaResumen">Gastos del mes</span>
+                <strong>@ViewBag.Pagina.GastosMesTexto</strong>
+            </article>
+            <article class="tarjetaResumen category">
+                <span class="etiquetaResumen">Categoría principal</span>
+                @if (ViewBag.Pagina.TieneCategoriaPrincipal)
+                {
+                    <strong>@ViewBag.Pagina.CategoriaPrincipalNombre</strong>
+                    <small>@ViewBag.Pagina.CategoriaPrincipalMontoTexto · @ViewBag.Pagina.CategoriaPrincipalPorcentajeTexto%</small>
+                }
+                else
+                {
+                    <strong>Sin gastos</strong>
+                    <small>Sin porcentajes</small>
+                }
+            </article>
+        </div>
+        <div class="movimientosBody">
+            <div class="movimientosPanel grandePanel">
+                <div class="panelBarraSuperior">
+                    <div class="movimientosBarraEncabezado">
+                        <h2>Movimientos recientes</h2>
+                    </div>
+                </div>
+                <div class="movimientosFiltrosContenedor">
+                    <form method="get" class="filtrosFormulario" asp-action="Index" asp-controller="Movimientos">
+                        <input type="hidden" name="pagina" value="1" />
+                        <div class="movimientosFiltroFila">
+                            <label class="field campoMes">
+                                <span>Mes</span>
+                                <select name="mes" data-period-month disabled="@(ViewBag.Pagina.Periodos.Count == 0)">
+                                    @if (ViewBag.Pagina.Periodos.Count == 0)
+                                    {
+                                        <option value="">Sin movimientos</option>
+                                    }
+                                    @foreach (var periodo in ViewBag.Pagina.Periodos)
+                                    {
+                                        <option value="@periodo.Mes" data-year="@periodo.Anio" selected="@(periodo.Anio == ViewBag.Pagina.Anio && periodo.Mes == ViewBag.Pagina.Mes)">@periodo.NombreMes</option>
+                                    }
+                                </select>
+                            </label>
+                            <label class="field campoAnio">
+                                <span>Año</span>
+                                <select name="anio" data-period-year disabled="@(ViewBag.Pagina.Periodos.Count == 0)">
+                                    @if (ViewBag.Pagina.Periodos.Count == 0)
+                                    {
+                                        <option value="">Sin movimientos</option>
+                                    }
+                                    @foreach (var opcion in ViewBag.Pagina.Anios)
+                                    {
+                                        <option value="@opcion.Valor" selected="@opcion.Seleccionada">@opcion.Texto</option>
+                                    }
+                                </select>
+                            </label>
+                            <label class="field campoBusqueda">
+                                <span>Buscar</span>
+                                <input type="search" name="busqueda" value="@ViewBag.Pagina.Busqueda" placeholder="Buscar movimiento o categoría" />
+                            </label>
+                            <label class="field campoSeleccionar">
+                                <span>Categoría</span>
+                                <select name="categoria">
+                                    <option value="">Todas</option>
+                                    @foreach (var opcion in ViewBag.Pagina.OpcionesCategoria)
+                                    {
+                                        <option value="@opcion.Valor" selected="@opcion.Seleccionada">@opcion.Texto</option>
+                                    }
+                                </select>
+                            </label>
+                            <div class="filtroAccionGrupo">
+                                <button type="submit" class="btnSecundario" disabled="@(ViewBag.Pagina.Periodos.Count == 0)">Buscar</button>
+                                @if (ViewBag.Pagina.TieneFiltros)
+                                {
+                                    <a asp-action="Index" asp-controller="Movimientos" class="enlaceReset">Limpiar</a>
+                                }
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="tablaContenedor">
+                    @if (ViewBag.Pagina.TotalResultados == 0)
+                    {
+                        <div class="vacioTabla">
+                            <p>No hay movimientos para este período.</p>
+                            @if (ViewBag.Pagina.TieneBusqueda)
+                            {
+                                <a asp-action="Index" asp-controller="Movimientos" asp-route-mes="@ViewBag.Pagina.Mes" asp-route-anio="@ViewBag.Pagina.Anio" class="enlaceReset">Ver todos</a>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <table class="movimientosTabla">
+                            <thead>
+                                <tr>
+                                    <th>Movimiento</th>
+                                    <th>Categoría</th>
+                                    <th>Fecha</th>
+                                    <th>Tipo</th>
+                                    <th>Monto</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in ViewBag.Pagina.Movimientos)
+                                {
+                                    <tr>
+                                        <td>
+                                            <div class="tdTitulo">
+                                                <span class="categoriaIcono icon icon-@item.IconoCategoria" aria-hidden="true"></span>
+                                                <span>@item.Descripcion</span>
+                                            </div>
+                                        </td>
+                                        <td><span class="pastillaEtiqueta">@item.Categoria</span></td>
+                                        <td>@item.FechaTexto</td>
+                                        <td><span class="tipoInsignia @item.TipoClase">@item.TipoMovimientoTexto</span></td>
+                                        <td class="amount @item.MontoClase">@item.Signo @item.MontoTexto</td>
+                                        <td>
+                                            @if (item.TieneAccionesDisponibles)
+                                            {
+                                                <div class="grupoAccionesTabla">
+                                                    <button type="button" class="tablaAccion" aria-label="Más opciones para @item.Descripcion" data-movement-menu-button data-movement-id="@item.IdMovimiento" data-movement-name="@item.Descripcion" data-movement-type="@item.TipoMovimientoTexto" data-movement-amount="@item.MontoDato" data-movement-origin="@item.Origen" aria-expanded="false">
+                                                        ⋯
+                                                    </button>
+                                                    <div class="menuAccionesTabla" role="menu" hidden>
+                                                        <button type="button" class="tablaAccionElemento" data-delete-movement data-movement-id="@item.IdMovimiento" data-movement-name="@item.Descripcion" data-movement-type="@item.TipoMovimientoTexto" data-movement-amount="@item.MontoDato" data-movement-origin="@item.Origen">
+                                                            Eliminar movimiento
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            }
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    }
+                </div>
+                <div class="paginacionBarra">
+                    <span>@ViewBag.Pagina.ContadorTexto</span>
+                    <div class="paginacionControles">
+                        @if (ViewBag.Pagina.TieneAnterior)
+                        {
+                            <a asp-action="Index"
+                            asp-controller="Movimientos"
+                            asp-route-mes="@ViewBag.Pagina.Mes"
+                            asp-route-anio="@ViewBag.Pagina.Anio"
+                            asp-route-busqueda="@ViewBag.Pagina.Busqueda"
+                            asp-route-categoria="@ViewBag.Pagina.CategoriaSeleccionadaId"
+                            asp-route-pagina="@ViewBag.Pagina.PaginaAnterior"
+                            class="paginaEnlace">Anterior</a>
+                    }
+                    <span>Página @ViewBag.Pagina.PaginaActual</span>
+                    @if (ViewBag.Pagina.TieneSiguiente)
+                    {
+                        <a asp-action="Index"
+                        asp-controller="Movimientos"
+                        asp-route-mes="@ViewBag.Pagina.Mes"
+                        asp-route-anio="@ViewBag.Pagina.Anio"
+                        asp-route-busqueda="@ViewBag.Pagina.Busqueda"
+                        asp-route-categoria="@ViewBag.Pagina.CategoriaSeleccionadaId"
+                        asp-route-pagina="@ViewBag.Pagina.PaginaSiguiente"
+                        class="paginaEnlace">Siguiente</a>
+                }
+            </div>
+        </div>
+    </div>
+    <div>
+        <article class="resumenPanel compactoPanel">
+            <div class="panelBarraSuperior pequenoBarraSuperior">
+                <h2>Resumen del mes</h2>
+            </div>
+            @if (ViewBag.Pagina.TieneGastos)
+            {
+                <div class="anilloContenedor">
+                    <div class="anilloGrafico" aria-label="Resumen de gastos del mes" style="background: @ViewBag.Pagina.DonutFondo;">
+                    </div>
+                    <div class="anilloTotal">
+                        <strong>@ViewBag.Pagina.GastosMesTexto</strong>
+                        <span>Total de gastos</span>
+                    </div>
+                </div>
+                <ul class="leyendaLista">
+                    @foreach (var item in ViewBag.Pagina.GastosPorCategoria)
+                    {
+                        <li>
+                            <span class="leyendaDot" style="background: @item.Color;"></span>
+                            <span>@item.NombreCategoria</span>
+                            <strong>@item.PorcentajeTexto%</strong>
+                        </li>
+                    }
+                </ul>
+            }
+            else
+            {
+                <p>Sin gastos en este período.</p>
+            }
+        </article>
+        <article class="resumenPanel compactoPanel">
+            <div class="panelBarraSuperior pequenoBarraSuperior">
+                <h2>Presupuesto mensual</h2>
+            </div>
+            @if (ViewBag.Pagina.TienePresupuesto)
+            {
+                <div class="presupuestoMeta">
+                    <div>
+                        <span>Límite</span>
+                        <strong>@ViewBag.Pagina.PresupuestoLimiteTexto</strong>
+                    </div>
+                    <div class="presupuestoDerecho">
+                        <span>Gastado</span>
+                        <strong>@ViewBag.Pagina.PresupuestoGastadoTexto</strong>
+                    </div>
+                </div>
+                <div class="presupuestoPista">
+                    <span style="width:@ViewBag.Pagina.PresupuestoAncho%"></span>
+                </div>
+                <div class="presupuestoUso">
+                    <strong>@ViewBag.Pagina.PresupuestoPorcentajeTexto%</strong>
+                    <span>@ViewBag.Pagina.PresupuestoMensaje</span>
+                </div>
+            }
+            else
+            {
+                <p>No definiste un presupuesto para este mes.</p>
+            }
+        </article>
+    </div>
+</div>
+</div>
+</section>
+<dialog id="nuevo-movimiento-modal" class="movimientoTipoDialogo" aria-labelledby="nuevo-movimiento-title" aria-describedby="nuevo-movimiento-description" data-open-form="false" data-open-form-type="selector" data-has-server-errors="false">
+    <div class="panelModalMovimiento">
+        <button type="button" class="movimientoModalCerrar" aria-label="Cerrar nuevo movimiento" data-close-movement-modal>
+            <span aria-hidden="true">×</span>
+        </button>
+        <div class="movimientoPaso" data-step="selector">
+            <header class="movimientoModalEncabezado">
+                <h2 id="nuevo-movimiento-title">Nuevo movimiento</h2>
+                <p id="nuevo-movimiento-description">Elegí qué tipo de movimiento querés registrar.</p>
+            </header>
+            <div class="movimientoTarjetaCuadricula" role="list" aria-label="Tipos de movimiento">
+                <article class="movimientoOpcionTarjeta expense" role="listitem">
+                    <span class="movimientoOpcionInsignia expense">SALIDA DE DINERO</span>
+                    <h3>Registrar gasto</h3>
+                    <p>Pagos, compras y servicios.</p>
+                    <button type="button" class="movimientoOpcionBoton expense" data-choice="gasto">
+                        Elegir gasto
+                    </button>
+                </article>
+                <article class="movimientoOpcionTarjeta income" role="listitem">
+                    <span class="movimientoOpcionInsignia income">ENTRADA DE DINERO</span>
+                    <h3>Registrar ingreso</h3>
+                    <p>Sueldos, ventas y cobros.</p>
+                    <button type="button" class="movimientoOpcionBoton income" data-choice="ingreso">
+                        Elegir ingreso
+                    </button>
+                </article>
+            </div>
+            <div class="accionesModalMovimiento">
+                <button type="button" class="btnSecundario" data-close-movement-modal>
+                    Cancelar
+                </button>
+            </div>
+            <p class="movimientoMensaje" id="movimientoMensaje" aria-live="polite" role="status" hidden></p>
+        </div>
+        <div class="movimientoPaso" data-step="ingreso" hidden>
+            <div class="movimientoFormularioBarraSuperior">
+                <button type="button" class="movimientoVolverEnlace" data-back-to-selector>
+                    <span aria-hidden="true">←</span> Volver
+                </button>
+            </div>
+            <header class="movimientoModalEncabezado">
+                <h2 id="movimiento-ingreso-title">Registrar ingreso</h2>
+                <p id="movimiento-ingreso-description">Completá los datos para guardar este movimiento.</p>
+            </header>
+            <form id="movimiento-ingreso-form" data-form-kind="ingreso" method="post" asp-controller="Movimientos" asp-action="RegistrarIngreso" novalidate>
+                <div class="movimientoFormularioTarjeta">
+                    <div class="movimientoFormularioSeccionTitulo">
+                        <h3>Datos del ingreso</h3>
+                        <p>Ingresá la información principal del movimiento.</p>
+                    </div>
+                    <div class="movimientoCampo movimientoCampoMonto">
+                        <label for="Monto">Monto</label>
+                        <div class="movimientoMontoEntradaContenedor">
+                            <span aria-hidden="true">$</span>
+                            <input id="Monto" name="Monto" type="text" inputmode="decimal" autocomplete="off" value="" placeholder="1.500,50" aria-invalid="false" data-money />
+                        </div>
+                    </div>
+                    <div class="movimientoCampo">
+                        <label for="IngresoDescripcion">Nombre (opcional)</label>
+                        <input id="IngresoDescripcion" name="Descripcion" type="text" maxlength="500" placeholder="Por ejemplo: sueldo" aria-invalid="false" />
+                    </div>
+                    <div class="movimientoCampo">
+                        <label for="IdCategoria">Categoría</label>
+                        <select id="IdCategoria" name="IdCategoria" aria-invalid="false">
+                            <option value="">Seleccionar categoría</option>
+                            @foreach (var categoria in ViewBag.CategoriasIngreso)
+                            {
+                                <option value="@categoria.IdCategoria">@categoria.NombreCategoria</option>
+                            }
+                        </select>
+                        @if (ViewBag.CategoriasIngreso.Count == 0)
+                        {
+                            <span class="field-validation-error">No hay categorías de ingreso disponibles para este usuario.</span>
+                        }
+                    </div>
+                    <div class="movimientoCampo">
+                        <label for="FechaMovimiento">Fecha del ingreso</label>
+                        <input id="FechaMovimiento" name="FechaMovimiento" type="date" value="@ViewBag.Hoy" aria-invalid="false" />
+                    </div>
+                    <fieldset class="repeticionMovimiento">
+                        <legend>¿Este ingreso se repite?</legend>
+                        <label class="movimientoRepeticionOpcion selected">
+                            <input type="radio" name="Repeticion" value="unico" checked />
+                            <span>No, es un ingreso único</span>
+                        </label>
+                        <label class="movimientoRepeticionOpcion disabled">
+                            <input type="radio" name="Repeticion" value="semanal" disabled />
+                            <span>Semanal</span>
+                        </label>
+                        <label class="movimientoRepeticionOpcion disabled">
+                            <input type="radio" name="Repeticion" value="mensual" disabled />
+                            <span>Mensual</span>
+                        </label>
+                        <label class="movimientoRepeticionOpcion disabled">
+                            <input type="radio" name="Repeticion" value="anual" disabled />
+                            <span>Anual</span>
+                        </label>
+                        <p class="movimientoRepeticionNota">La repetición estará disponible próximamente.</p>
+                    </fieldset>
+                </div>
+                <div class="pieFormularioMovimiento">
+                    <button type="button" class="btnSecundario" data-close-movement-modal>Cancelar</button>
+                    <button type="submit" class="btnPrincipal movimientoEnviar">Guardar ingreso</button>
+                </div>
+            </form>
+        </div>
+        <div class="movimientoPaso" data-step="gasto" hidden>
+            <div class="movimientoFormularioBarraSuperior">
+                <button type="button" class="movimientoVolverEnlace" data-back-to-selector>
+                    <span aria-hidden="true">←</span> Volver
+                </button>
+            </div>
+            <header class="movimientoModalEncabezado">
+                <h2 id="movimiento-gasto-title">Registrar gasto</h2>
+                <p id="movimiento-gasto-description">Completá los datos para guardar este movimiento.</p>
+            </header>
+            <form id="movimiento-gasto-form" data-form-kind="gasto" method="post" asp-controller="Movimientos" asp-action="RegistrarGasto" novalidate>
+                <div class="movimientoFormularioTarjeta">
+                    <div class="movimientoFormularioSeccionTitulo">
+                        <h3>Datos del gasto</h3>
+                        <p>Ingresá la información principal del movimiento.</p>
+                    </div>
+                    <div class="movimientoCampo movimientoCampoMonto">
+                        <label for="GastoMonto">¿Cuánto gastaste?</label>
+                        <div class="movimientoMontoEntradaContenedor gastoMontoEntradaContenedor">
+                            <span aria-hidden="true">$</span>
+                            <input id="GastoMonto" name="Monto" type="text" inputmode="decimal" autocomplete="off" value="" placeholder="0,00" aria-invalid="false" data-money />
+                        </div>
+                    </div>
+                    <div class="movimientoCampo">
+                        <label for="GastoDescripcion">Nombre (opcional)</label>
+                        <input id="GastoDescripcion" name="Descripcion" type="text" maxlength="500" placeholder="Por ejemplo: supermercado" aria-invalid="false" />
+                    </div>
+                    <div class="movimientoCampo">
+                        <label for="GastoIdCategoria">Categoría</label>
+                        <select id="GastoIdCategoria" name="IdCategoria" aria-invalid="false">
+                            <option value="">Seleccionar categoría</option>
+                            @foreach (var categoria in ViewBag.CategoriasGasto)
+                            {
+                                <option value="@categoria.IdCategoria">@categoria.NombreCategoria</option>
+                            }
+                        </select>
+                        @if (ViewBag.CategoriasGasto.Count == 0)
+                        {
+                            <span class="field-validation-error">No hay categorías de gasto disponibles para este usuario.</span>
+                        }
+                    </div>
+                    <div class="movimientoCampo">
+                        <label for="GastoFechaMovimiento">Fecha del gasto</label>
+                        <input id="GastoFechaMovimiento" name="FechaMovimiento" type="date" value="@ViewBag.Hoy" aria-invalid="false" />
+                    </div>
+                    <fieldset class="repeticionMovimiento">
+                        <legend>¿Este gasto se repite?</legend>
+                        <label class="movimientoRepeticionOpcion selected">
+                            <input type="radio" name="Repeticion" value="unico" checked />
+                            <span>No, es un gasto único</span>
+                        </label>
+                        <label class="movimientoRepeticionOpcion disabled">
+                            <input type="radio" name="Repeticion" value="semanal" disabled />
+                            <span>Semanal</span>
+                        </label>
+                        <label class="movimientoRepeticionOpcion disabled">
+                            <input type="radio" name="Repeticion" value="mensual" disabled />
+                            <span>Mensual</span>
+                        </label>
+                        <label class="movimientoRepeticionOpcion disabled">
+                            <input type="radio" name="Repeticion" value="anual" disabled />
+                            <span>Anual</span>
+                        </label>
+                        <p class="movimientoRepeticionNota">La repetición estará disponible próximamente.</p>
+                    </fieldset>
+                </div>
+                <div class="pieFormularioMovimiento">
+                    <button type="button" class="btnSecundario" data-close-movement-modal>Cancelar</button>
+                    <button type="submit" class="btnPrincipal movimientoEnviar gastoEnviar">Guardar gasto</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</dialog>
+<dialog id="eliminarMovimientoDialogo" class="eliminarMovimientoDialogo" aria-labelledby="delete-movimiento-title" aria-describedby="delete-movimiento-description">
+    <div class="eliminarMovimientoPanel">
+        <button type="button" class="movimientoModalCerrar" aria-label="Cerrar eliminación de movimiento" data-close-delete-dialog>
+            <span aria-hidden="true">×</span>
+        </button>
+        <div class="eliminarMovimientoContenido">
+            <div class="eliminarMovimientoIcono" aria-hidden="true">
+                !
+            </div>
+            <h2 id="delete-movimiento-title">Eliminar movimiento</h2>
+            <p id="delete-movimiento-description" class="eliminarMovimientoPregunta">¿Seguro que querés eliminar «<span data-delete-movement-name>movimiento</span>»?</p>
+            <p class="eliminarMovimientoAdvertencia">Esta acción no se puede deshacer.</p>
+            <div class="eliminarMovimientoInformacion">
+                <span class="eliminarMovimientoInformacionEtiqueta">Efecto en el saldo</span>
+                <p data-delete-movement-impact>Al eliminar este gasto, tu saldo disponible aumentará en $0.</p>
+            </div>
+        </div>
+        <form id="eliminarMovimientoFormulario" method="post" asp-controller="Movimientos" asp-action="Eliminar" class="eliminarMovimientoFormulario">
+            <input type="hidden" name="idMovimiento" value="" />
+            <input type="hidden" name="origen" value="Movimiento" />
+            <input type="hidden" name="mes" value="@ViewBag.Pagina.Mes" />
+            <input type="hidden" name="anio" value="@ViewBag.Pagina.Anio" />
+            <input type="hidden" name="busqueda" value="@ViewBag.Pagina.Busqueda" />
+            <input type="hidden" name="categoria" value="@ViewBag.Pagina.CategoriaSeleccionadaId" />
+            <input type="hidden" name="pagina" value="@ViewBag.Pagina.PaginaActual" />
+            <div class="pieFormularioMovimiento eliminarFormularioPie">
+                <button type="button" class="btnSecundario" data-close-delete-dialog>Cancelar</button>
+                <button type="submit" class="btnPeligro" data-delete-submit>Eliminar movimiento</button>
+            </div>
+        </form>
+    </div>
+</dialog>

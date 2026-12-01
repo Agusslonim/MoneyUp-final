@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>@ViewBag.Title | MoneyUp</title>
+        <link rel="icon" type="image/png" href="~/images/logo-original.png" />
+        <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+        @await RenderSectionAsync("Styles", required: false)
+    </head>
+    <body class="privadoBody">
+        <header class="privadoEncabezado">
+            <div class="container privadoEncabezadoInterior">
+                <a class="privadoMarca" asp-controller="Inicio" asp-action="Index" aria-label="MoneyUp, inicio privado">
+                    <span>MoneyUp</span>
+                </a>
+                <nav class="privadoNavegacion" aria-label="Navegación privada">
+                    <a class="@ViewBag.InicioActivo" asp-controller="Inicio" asp-action="Index">Inicio</a>
+                    <a class="@ViewBag.MovimientosActivo" asp-controller="Movimientos" asp-action="Index">Movimientos</a>
+                    <a class="@ViewBag.MetasActivo" asp-controller="Metas" asp-action="Index">Metas</a>
+                    <a aria-disabled="true" tabindex="-1" title="Próximamente">Estadísticas</a>
+                    <a aria-disabled="true" tabindex="-1" title="Próximamente">Aprendé con Up</a>
+                </nav>
+                <div class="privadoAcciones" aria-label="Acciones de usuario">
+                    <button type="button" class="privadoIconoBoton privadoNotificationBoton" aria-label="Notificaciones (próximamente)" disabled>
+                        <span class="icon icon-notificaciones" aria-hidden="true"></span>
+                    </button>
+                    <form asp-controller="Cuenta" asp-action="CerrarSesion" method="post" aria-label="Cerrar sesión">
+                        <button type="submit" class="privadoIconoBoton privadoProfileBoton" aria-label="Cerrar sesión">
+                            <span class="icon icon-usuario" aria-hidden="true"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </header>
+        <main id="contenido" class="privadoPrincipal" tabindex="-1">
+            @RenderBody()
+        </main>
+        <footer class="privadoPie">
+            <div class="container privadoPieInterior">
+                <div class="privadoPieMarca">
+                    <span>MoneyUp</span>
+                    <p>Organizá tu dinero, alcanzá tus metas.</p>
+                </div>
+                <div class="privadoPieEnlaces">
+                    <span>Teléfono: +54 11 1234 5678</span>
+                    <span>Instagram</span>
+                    <span>Mail</span>
+                    <span>Ayuda</span>
+                </div>
+                <div class="privadoPieTexto">
+                    © MoneyUp — Proyecto educativo
+                </div>
+            </div>
+        </footer>
+        <script src="~/js/site.js" asp-append-version="true" defer></script>
+        <script src="~/js/money.js" asp-append-version="true" defer></script>
+        @await RenderSectionAsync("Scripts", required: false)
+        <script src="~/js/requests.js" asp-append-version="true" defer></script>
+    </body>
+</html>

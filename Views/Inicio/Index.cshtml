@@ -1,0 +1,119 @@
+<section class="privadoContenedor">
+    <div class="container privadoWelcome">
+        <div class="privadoWelcomeTexto">
+            <h1 class="privadoTitulo">Hola, @ViewBag.Pagina.NombreUsuario</h1>
+            <p class="privadoSubtitle">Bienvenido a MoneyUp. Acá podés ver un resumen de tu situación financiera y seguir avanzando hacia tus metas.</p>
+        </div>
+    </div>
+    <div class="container privadoDiseno">
+        <div class="privadoPrincipalColumn">
+            <article class="panel saldoPanel">
+                <div class="panelSaldoIzquierdo">
+                    <div class="saldoIcono" aria-hidden="true">
+                        <span class="icon icon-dinero"></span>
+                    </div>
+                    <div class="saldoTexto">
+                        <span class="label">Tu saldo actual</span>
+                        <strong>@ViewBag.Pagina.SaldoTexto</strong>
+                    </div>
+                </div>
+                <div class="saldoGrafico" aria-hidden="true">
+                    <span class="bar barraVioleta" style="height: 42%;"></span>
+                    <span class="bar barraCeleste" style="height: 62%;"></span>
+                    <span class="bar barraVioletaClara" style="height: 84%;"></span>
+                    <svg class="saldoCurve" viewBox="0 0 120 90" preserveAspectRatio="xMidYMid meet" role="presentation">
+                        <path d="M6 70 C 24 63, 42 57, 54 52 C 68 46, 78 34, 94 20 M 94 20 L 104 24 M 94 20 L 102 10" fill="none" stroke="#62d9ef" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </article>
+            <article class="panel">
+                <div class="panelEncabezado">
+                    <div class="panelTituloContenedor">
+                        <span class="panelIcono icon icon-objetivo" aria-hidden="true"></span>
+                        <h2>Últimos movimientos</h2>
+                    </div>
+                    <a asp-controller="Movimientos" asp-action="Index" class="panelEnlace">Ver todos →</a>
+                </div>
+                @if (ViewBag.Pagina.TieneMovimientos)
+                {
+                    <div class="movimientoLista">
+                        @foreach (var movimiento in ViewBag.Pagina.UltimosMovimientos)
+                        {
+                            <div class="movimientoFila">
+                                <div class="movimientoMeta">
+                                    <span class="movimientoIcono icon icon-@movimiento.Icono" aria-hidden="true"></span>
+                                    <div class="movimientoTexto">
+                                        <strong>@movimiento.Descripcion</strong>
+                                        <span>@movimiento.FechaTexto</span>
+                                    </div>
+                                </div>
+                                <div class="movimientoCategoria">
+                                    <span>@movimiento.Categoria</span>
+                                </div>
+                                <div class="movimientoMonto @movimiento.MontoClase">
+                                    @movimiento.Signo @movimiento.MontoTexto
+                                </div>
+                            </div>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="vacioEstado">Todavía no registraste movimientos.</p>
+                }
+            </article>
+        </div>
+        <aside class="privadoLateralColumn">
+            <article class="panel">
+                <div class="panelEncabezado">
+                    <div class="panelTituloContenedor">
+                        <span class="panelIcono icon icon-meta" aria-hidden="true"></span>
+                        <h2>Tus metas</h2>
+                    </div>
+                    <a asp-controller="Metas" asp-action="Index" class="panelEnlace">Ver todas →</a>
+                </div>
+                @if (ViewBag.Pagina.TieneMetas)
+                {
+                    <ul class="listaMetasInicio">
+                        @foreach (var meta in ViewBag.Pagina.Metas)
+                        {
+                            <li>
+                                <div>
+                                    <div>
+                                        <span>📌</span>
+                                        <span>@meta.Nombre</span>
+                                    </div>
+                                    <strong>@meta.PorcentajeTexto</strong>
+                                </div>
+                                <div>
+                                    <span style="width: @meta.Ancho%"></span>
+                                </div>
+                                <div>
+                                    <small>@meta.AhorroTexto</small>
+                                    <small>@meta.ObjetivoTexto</small>
+                                </div>
+                            </li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p class="vacioEstado">Todavía no creaste metas.</p>
+                }
+            </article>
+            <article class="panel mensajePanel">
+                <div class="panelEncabezado compactoEncabezado">
+                    <div class="panelTituloContenedor">
+                        <span class="panelIcono icon icon-idea" aria-hidden="true"></span>
+                        <h2>Mensaje de Up</h2>
+                    </div>
+                    <span class="chevron">›</span>
+                </div>
+                <div class="mensajeCaja">
+                    <strong>@ViewBag.Pagina.MensajeUp</strong>
+                    <p>@ViewBag.Pagina.MensajeUpDetalle</p>
+                </div>
+            </article>
+        </aside>
+    </div>
+</section>

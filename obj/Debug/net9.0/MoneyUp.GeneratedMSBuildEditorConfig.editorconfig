@@ -1,0 +1,85 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = MoneyUp
+build_property.RootNamespace = MoneyUp
+build_property.ProjectDir = Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = Z:\MoneyUp escenciales\MoneyUp-ultimo\MoneyUp
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Cuenta/IniciarSesion.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXEluaWNpYXJTZXNpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Cuenta/Proximamente.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXFByb3hpbWFtZW50ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Cuenta/Registro.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXFJlZ2lzdHJvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Inicio/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5pY2lvXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Metas/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWV0YXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Metas/_Contenido.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWV0YXNcX0NvbnRlbmlkby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Movimientos/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aW1pZW50b3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Movimientos/_Contenido.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aW1pZW50b3NcX0NvbnRlbmlkby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Shared/_LayoutCuenta.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRDdWVudGEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Shared/_LayoutPrivado.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXRQcml2YWRvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[Z:/MoneyUp escenciales/MoneyUp-ultimo/MoneyUp/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

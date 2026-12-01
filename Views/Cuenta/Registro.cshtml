@@ -1,0 +1,66 @@
+<section class="contenedorAcceso">
+    <div class="panelAcceso panelAccesoIzquierdo">
+        <div class="accesoMarcaContenedor">
+            <img src="~/images/logo-original.png" alt="MoneyUp" class="logoAcceso" />
+        </div>
+        <h1>¡Creá tu cuenta en MoneyUp!</h1>
+        <p>Organizá tus gastos, alcanzá tus metas y tomá el control de tu dinero.</p>
+    </div>
+    <div class="panelAcceso">
+        <div class="tarjetaAcceso">
+            <div class="encabezadoAcceso">
+                <h2>Registrarse</h2>
+                <p>Completá tus datos para comenzar.</p>
+            </div>
+            <form asp-action="Registro" method="post" novalidate>
+                <div data-form-errors class="formularioResumen" aria-live="polite">
+                </div>
+                <div class="campoGrupo">
+                    <label for="NombreCompleto" class="sr-only">Nombre completo</label>
+                    <div class="entradaContenedor">
+                        <span class="campoIcono" aria-hidden="true"><span class="icon icon-usuario"></span></span>
+                        <input id="NombreCompleto" name="NombreCompleto" autocomplete="name" placeholder="Nombre completo"/>
+                    </div>
+                    <span data-error-for="NombreCompleto" class="campoError"></span>
+                </div>
+                <div class="campoGrupo">
+                    <label for="Email" class="sr-only">Correo electrónico</label>
+                    <div class="entradaContenedor">
+                        <span class="campoIcono" aria-hidden="true"><span class="icon icon-correo"></span></span>
+                        <input id="Email" name="Email" type="email" autocomplete="email" placeholder="Correo electrónico"/>
+                    </div>
+                    <span data-error-for="Email" class="campoError"></span>
+                </div>
+                <div class="campoGrupo">
+                    <label for="Contrasena" class="sr-only">Contraseña</label>
+                    <div class="entradaContenedor contrasenaContenedor">
+                        <span class="campoIcono" aria-hidden="true"><span class="icon icon-candado"></span></span>
+                        <input id="Contrasena" name="Contrasena" type="password" autocomplete="new-password" placeholder="Contraseña" />
+                        <button type="button" class="alternarContrasena" data-target="Contrasena" aria-label="Mostrar contraseña" aria-pressed="false" title="Mostrar contraseña">
+                            <span class="alternarContrasenaIcono" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                    <span data-error-for="Contrasena" class="campoError"></span>
+                </div>
+                <div class="campoGrupo">
+                    <label for="ConfirmarContrasena" class="sr-only">Confirmar contraseña</label>
+                    <div class="entradaContenedor contrasenaContenedor">
+                        <span class="campoIcono" aria-hidden="true"><span class="icon icon-candado"></span></span>
+                        <input id="ConfirmarContrasena" name="ConfirmarContrasena" type="password" autocomplete="new-password" placeholder="Confirmar contraseña" />
+                        <button type="button" class="alternarContrasena" data-target="ConfirmarContrasena" aria-label="Mostrar contraseña" aria-pressed="false" title="Mostrar contraseña">
+                            <span class="alternarContrasenaIcono" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                    <span data-error-for="ConfirmarContrasena" class="campoError"></span>
+                </div>
+                <button type="submit" class="button botonPrincipal accesoEnviar">Crear cuenta</button>
+            </form>
+            <div class="accesoSeparador">
+            </div>
+            <p class="accesoAlternar">¿Ya tenés una cuenta? <a asp-action="IniciarSesion">Iniciar sesión</a></p>
+        </div>
+    </div>
+</section>
+@section Scripts {
+    <script src="~/js/account-validation.js" defer></script>
+}
